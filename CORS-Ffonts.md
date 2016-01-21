@@ -1,0 +1,1 @@
+If fonts aren't loading from secure sandbox simply upload assets/.htaccess to you sandbox to allow fonts to load on ysw test store.
