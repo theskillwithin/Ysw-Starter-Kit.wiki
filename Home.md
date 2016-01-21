@@ -9,6 +9,7 @@ When doing the front-end Jade is used to add the head/header/footer for each pag
 asset file => file location after compile/concat  
 
 # **Assets ** 
+This is great because in sass and js import, if you don't import it then the compile doesn't put it into lib/xxxx so could store as many assets as you want and turn on and off at will.
 
 ## JS
 Main JS file assets/js/ysw-core-scripts.js  => lib/xxxx/ysw-core-scripts.js  
