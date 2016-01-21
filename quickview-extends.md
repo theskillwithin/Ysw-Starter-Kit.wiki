@@ -8,3 +8,5 @@ set the #uswQVbox extend to match the selector you used for quickview.
 #yswQVbox {
 	@extend .main;
 ```
+
+don't forget assets/ysw/quickview
