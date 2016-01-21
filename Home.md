@@ -8,16 +8,18 @@ When doing the front-end Jade is used to add the head/header/footer for each pag
 
 asset file => file location after compile/concat  
 
-Assets  
+## **Assets ** 
 
 Main JS file assets/js/ysw-core-scripts.js  => lib/xxxx/ysw-core-scripts.js  
 use the following to concat your js into ysw-core-scripts  
+```
 //@prepros-append second.js  
 //@prepros-prepend second.js  
-Globbing can be used to prepend or append all js files in alphabetical order.  
+///Globbing can be used to prepend or append all js files in alphabetical order.  
 //@prepros-prepend folder/*.js  
+```
 
-CSS  
+## **CSS  **
 
 main css:  ysw-styles.css => lib/xxxx/ysw-core-scripts.js  
 (checkout css ysw-checkout.sass  => lib/xxxx/ysw-checkout.css)  
