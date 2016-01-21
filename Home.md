@@ -8,8 +8,9 @@ When doing the front-end Jade is used to add the head/header/footer for each pag
 
 asset file => file location after compile/concat  
 
-## **Assets ** 
+# **Assets ** 
 
+## JS
 Main JS file assets/js/ysw-core-scripts.js  => lib/xxxx/ysw-core-scripts.js  
 use the following to concat your js into ysw-core-scripts  
 ```
